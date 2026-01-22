@@ -36,20 +36,6 @@ Este repositório contém a **landing page promocional** do Tecboard, desenvolvi
 
 ---
 
-## 🚀 Versão Demo
-
-**Experimente o Tecboard gratuitamente! **
-
-👉 [**BAIXAR VERSÃO DEMO**](#) 👈
-
-A versão demo oferece:
-- ✓ Acesso completo por 14 dias
-- ✓ Monitoramento de até 3 aplicações
-- ✓ Todos os recursos premium
-- ✓ Sem necessidade de cartão de crédito
-
----
-
 ## 💻 Tecnologias Utilizadas
 
 Esta landing page foi desenvolvida com: 
@@ -153,18 +139,6 @@ npx http-server
 - [ ] Adicionar vídeo demonstrativo
 - [ ] Implementar chatbot de suporte
 - [ ] Versão em inglês da landing page
-
----
-
-## 🤝 Como Contribuir
-
-Contribuições são sempre bem-vindas!  Se você quer ajudar a melhorar o Tecboard:
-
-1. Faça um Fork do projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
-3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
-4. Push para a branch (`git push origin feature/AmazingFeature`)
-5. Abra um Pull Request
 
 ---
 
