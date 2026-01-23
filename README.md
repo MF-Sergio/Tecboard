@@ -1,8 +1,6 @@
 <div align="center">
   <img src="img/logo-tecboard-branco.png" alt="Tecboard Logo" width="200"/>
   
-  # 📊 Tecboard
-  
   ### Monitoramento em Tempo Real para suas Aplicações
   
   [![Website](https://img.shields.io/badge/Website-Live-brightgreen)](https://tecboard-ochre-six.vercel.app)
@@ -10,7 +8,7 @@
   [![HTML](https://img.shields.io/badge/HTML-50%25-orange. svg)](https://github.com/MF-Sergio/Tecboard)
   [![CSS](https://img.shields.io/badge/CSS-50%25-blue.svg)](https://github.com/MF-Sergio/Tecboard)
   
-  [🚀 Testar Versão Demo](#) | [📖 Documentação](#sobre) | [💬 Suporte](#contato)
+ [📖 Documentação](#sobre) | [💬 Suporte](#contato)
   
 </div>
 
@@ -18,23 +16,14 @@
 
 ## 🎯 Sobre o Projeto
 
-**Tecboard** é um aplicativo inovador de monitoramento em tempo real que garante que suas aplicações nunca saiam do ar sem você saber. Com alertas inteligentes e interface intuitiva, o Tecboard é a solução ideal para desenvolvedores e empresas que buscam máxima disponibilidade.
+**Tecboard** é um projeto para treinamento para aplicação de conhecimento sobre SEO dentro do front end.
+Aplicativo inovador de monitoramento em tempo real que garante que suas aplicações nunca saiam do ar sem você saber. Com alertas inteligentes e interface intuitiva, o Tecboard é a solução ideal para desenvolvedores e empresas que buscam máxima disponibilidade.
 
 Este repositório contém a **landing page promocional** do Tecboard, desenvolvida com foco em: 
 - ✅ **SEO otimizado** para melhor posicionamento no Google
 - ✅ **Performance e velocidade** de carregamento
 - ✅ **Compartilhamento social** otimizado (Open Graph)
 - ✅ **Conversão** de visitantes em usuários
-
-### 🌟 Características Principais
-
-- 📱 **Monitoramento em Tempo Real** - Acompanhe o status das suas aplicações 24/7
-- 🔔 **Alertas Inteligentes** - Notificações instantâneas quando algo der errado
-- 📊 **Dashboard Intuitivo** - Visualize métricas e eventos de forma clara
-- 🎨 **Interface Moderna** - Design responsivo e experiência de usuário otimizada
-- ⚡ **Alta Performance** - Sistema leve e rápido
-
----
 
 ## 💻 Tecnologias Utilizadas
 
@@ -152,9 +141,9 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 **Desenvolvido por:** [MF-Sergio](https://github.com/MF-Sergio)
 
-- 📧 Email: contato@tecboard.com
+- 📧 Email: sergiomf.pro@gmail.com
 - 🌐 Website: [tecboard-ochre-six.vercel. app](https://tecboard-ochre-six.vercel.app)
-- 💼 LinkedIn: [Seu LinkedIn](#)
+- 💼 LinkedIn: [MF-Sergio](https://www.linkedin.com/in/mf-sergio/)
 
 ---
 
@@ -166,12 +155,6 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 - Alertas inteligentes
 - Uptime monitoring
 - Application monitoring
-
-### Compartilhe o Tecboard
-
-[![Share on Twitter](https://img.shields.io/badge/Share-Twitter-1DA1F2? style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/intent/tweet?text=Conheça%20o%20Tecboard%20-%20Monitoramento%20em%20tempo%20real%20para%20suas%20aplicações! &url=https://tecboard-ochre-six. vercel.app)
-[![Share on LinkedIn](https://img.shields.io/badge/Share-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/sharing/share-offsite/?url=https://tecboard-ochre-six.vercel.app)
-[![Share on Facebook](https://img.shields.io/badge/Share-Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/sharer/sharer.php?u=https://tecboard-ochre-six.vercel.app)
 
 ---
 
